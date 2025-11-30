@@ -1,0 +1,5 @@
+google-adk
+google-genai
+kaggle-secrets
+ipython
+jupyter
